@@ -78,7 +78,7 @@ zip = { version = "9.2", default-features = false, features = ["deflate-flate2-z
 flate2 = { version = "1.1", default-features = false, features = ["zlib-rs"] }
 # FD-05: the inventory as an Excel file (and inside FD-08's handover pack). Written only; every text cell goes in as a
 # string, never a formula. It writes its xlsx with the zip crate above.
-rust_xlsxwriter = { version = "0.102", default-features = false }
+rust_xlsxwriter = { version = "0.104", default-features = false }
 # FD-09: the certificate viewer's TLS handshake (rustls, above) over a TCP connection or a jump host's channel,
 # and a certificate's SHA-1 fingerprint beside its SHA-256 one. The versions reqwest and russh already pull in.
 tokio-rustls = { version = "0.26", default-features = false, features = ["tls12"] }
@@ -95,7 +95,7 @@ http-body-util = "0.1"
 # VM-28: install configs' YAML (Ubuntu autoinstall, cloud-init user data) checked with its line numbers. The event
 # parser alone (spans per event; two small dependencies), from the maintainers of yaml-rust2; it passes the YAML test
 # suite. Remotely builds its own tree from the events and reads scalars as PyYAML (YAML 1.1) does, as the installers do.
-saphyr-parser = "0.3"
+saphyr-parser = "0.4"
 # VM-28: a user's password goes into a rendered answer file only as a SHA-512 crypt hash (`$6$`), salted afresh each
 # render. RustCrypto's, on the sha2 0.11 above; the salt comes from getrandom, so its own getrandom feature stays off.
 sha-crypt = { version = "0.6", default-features = false, features = ["alloc", "password-hash"] }
