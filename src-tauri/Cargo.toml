@@ -52,7 +52,7 @@ tauri-plugin-single-instance = "2"
 # QL-13: a library entry's manual page opens in the default browser (ShellExecuteW); QL-15: the startup error
 # message box; SS-03 (R9): resume and new-address notifications wake terminals waiting to reconnect. The version
 # the core and Tauri already use.
-windows = { version = "0.62", features = [
+windows = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_NetworkManagement_IpHelper",
     "Win32_NetworkManagement_Ndis",
